@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="images/logo-ucad.png" alt="Logo de l'Université Cheikh Anta Diop de Dakar" width="140">
-</p>
+
 
 <p align="center">
   <b>Université Cheikh Anta Diop de Dakar</b><br>
